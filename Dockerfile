@@ -20,6 +20,7 @@ COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev
 
 COPY . .
+RUN unzip -oq asian.zip
 
 HEALTHCHECK --interval=60s --timeout=10s --start-period=120s \
     CMD test -z "$HEALTH_PORT" || curl -fsS "http://127.0.0.1:$HEALTH_PORT/health" || exit 1
