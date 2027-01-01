@@ -1,0 +1,125 @@
+{
+  "name": "AsianXMusic",
+  "description": "Telegram video chat music bot",
+  "stack": "container",
+  "env": {
+    "API_ID": {
+      "description": "my.telegram.org se",
+      "required": true
+    },
+    "API_HASH": {
+      "description": "my.telegram.org se",
+      "required": true
+    },
+    "BOT_TOKEN": {
+      "description": "@BotFather se",
+      "required": true
+    },
+    "MONGO_URL": {
+      "description": "MongoDB connection URL",
+      "required": true
+    },
+    "LOGGER_ID": {
+      "description": "Log group ID (bot admin ho)",
+      "required": true
+    },
+    "OWNER_ID": {
+      "description": "Tumhari Telegram ID",
+      "required": true
+    },
+    "SESSION": {
+      "description": "Assistant ka Pyrogram string session",
+      "required": true
+    },
+    "SESSION2": {
+      "description": "Assistant 2",
+      "required": false
+    },
+    "SESSION3": {
+      "description": "Assistant 3",
+      "required": false
+    },
+    "SUPPORT_CHAT": {
+      "description": "Support group link",
+      "required": false
+    },
+    "SUPPORT_CHANNEL": {
+      "description": "Channel link",
+      "required": false
+    },
+    "COOKIES_URL": {
+      "description": "YouTube cookies ka private https link",
+      "required": false
+    },
+    "SPOTIFY_CLIENT_ID": {
+      "description": "Spotify (optional)",
+      "required": false
+    },
+    "SPOTIFY_CLIENT_SECRET": {
+      "description": "Spotify (optional)",
+      "required": false
+    },
+    "DURATION_LIMIT": {
+      "description": "Minutes",
+      "required": false
+    },
+    "AUTO_END": {
+      "description": "True/False",
+      "required": false
+    },
+    "AUTO_LEAVE": {
+      "description": "True/False",
+      "required": false
+    },
+    "HEROKU_API_KEY": {
+      "description": "/setvar ke liye (optional)",
+      "required": false
+    },
+    "HEROKU_APP_NAME": {
+      "description": "/setvar ke liye (optional)",
+      "required": false
+    },
+    "BOT_NAME": {
+      "description": "Bot ka naam",
+      "required": false
+    },
+    "FONT_STYLE": {
+      "description": "smallcaps / bold / normal",
+      "required": false
+    },
+    "BUTTON_COLORS": {
+      "description": "True/False",
+      "required": false
+    },
+    "THEME_COLOR": {
+      "description": "#hex ya khali",
+      "required": false
+    },
+    "SUDO_USERS": {
+      "description": "Co-owner / sudo IDs (space se)",
+      "required": false
+    },
+    "BACKUP_CHAT": {
+      "description": "Backup group link",
+      "required": false
+    },
+    "AUTOPLAY_POOL": {
+      "description": "Autoplay list size (50)",
+      "required": false
+    },
+    "AUTOPLAY_MIN": {
+      "description": "Refill se pehle minimum (35)",
+      "required": false
+    },
+    "KEEP_CHATS": {
+      "description": "Auto-leave se bachane wale chat IDs",
+      "required": false
+    }
+  },
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  }
+}

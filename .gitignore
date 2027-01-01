@@ -1,0 +1,16 @@
+.env
+.cache
+.idea
+log.txt
+.DS_Store
+.venv/
+venv/
+cache/
+downloads/
+__pycache__/
+asian/cookies/*.txt
+*.session
+*.session-journal
+.env.*
+cookies.txt
+errors.txt

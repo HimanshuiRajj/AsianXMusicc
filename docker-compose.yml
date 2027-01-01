@@ -1,0 +1,11 @@
+services:
+  bot:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    volumes:
+      - ./asian/cookies:/app/asian/cookies
+    logging:
+      options:
+        max-size: "10m"
+        max-file: "3"
